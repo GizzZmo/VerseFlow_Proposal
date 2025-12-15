@@ -12,7 +12,7 @@
     "test": "echo 'Tests placeholder - add testing framework if needed'"
   },
   "dependencies": {
-    "react-dom": "^19.1.1",
+    "react-dom": "^19.2.3",
     "react": "^19.1.1"
   },
   "devDependencies": {
